@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Hafiz M. Hussain</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">Hafiz M. Hussain<span>.</span></a>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h3>Hi There, I'm</h3>
+            <h1>Hafiz M. Hussain</h1>
+            <p>I am a <span id="typing"></span></p>
+            <div class="socials" style="margin-bottom: 20px;">
+                <a href="https://github.com/hafizhussainlodhi" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/hafizhussainlodhi/" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/hasanlodhi123/" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="left-col">
+                <div class="profile-wrapper">
+                    <img src="myImagePortfolio.png"
+                        alt="Profile">
+                </div>
+                <div class="personal-info">
+                    <p><strong>Name:</strong> Hafiz M. Hussain</p>
+                    <p><strong>Job Role:</strong> Frontend Developer</p>
+                    <p><strong>Experience:</strong> Fresh / Professional</p>
+                    <p><strong>Address:</strong> Pakistan</p>
+                </div>
+                <div class="skills-section">
+                    <h3>My Skills</h3>
+                    <div class="skill-bar">
+                        <div class="info"><span>HTML5</span><span>95%</span></div>
+                        <div class="bar"><span style="width: 95%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info"><span>CSS3</span><span>85%</span></div>
+                        <div class="bar"><span style="width: 85%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info"><span>JavaScript</span><span>80%</span></div>
+                        <div class="bar"><span style="width: 80%"></span></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="right-col">
+                <h1 class="about-heading">About <span>Me</span></h1>
+                <p class="about-desc">
+                    "I am a passionate Frontend Developer seeking an internship to apply my technical skills in real-world projects and learn from industry experts.".
+                </p>
+                <div class="details-table">
+                    <div class="row"><span class="label">Profile:</span><span class="val">Web Development</span></div>
+                    <div class="row"><span class="label">Education:</span><span class="val">Intermidiate</span></div>
+                    <div class="row"><span class="label">Language:</span><span class="val">English, Urdu</span></div>
+                    <div class="row"><span class="label">Other Skills:</span><span class="val">Git, Figma,
+                            Bootstrap</span></div>
+                    <div class="row"><span class="label">Interest:</span><span class="val">Coding, Travel</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <i class="fa-solid fa-staff-snake"></i>
+                <h3>Snake Game</h3>
+                <p>A full responsive dark theme & light theme.</p>
+                <a href="https://snake-game-rouge-theta.vercel.app/" target="_blank" class="btn-link">Click link</a>
+            </div>
+
+            <div class="project-card">
+                <i class="fab fa-spotify"></i>
+                <h3>Spotify Clone</h3>
+                <p>Interactive Multiple Music responsive.</p>
+                <a href="https://spotify-psi-wheat.vercel.app/" target="_blank" class="btn-link">Click link</a>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-share-nodes"></i>
+                <h3>Mini Social App</h3>
+                <p>Post edit, like, description, Watching.</p>
+                <a href="https://mini-hackthon.vercel.app/" target="_blank" class="btn-link">Click link</a>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-key"></i>
+                <h3>Password Generator</h3>
+                <p>Uppercase, lowercase, symbol, number.</p>
+                <a href="https://projects-mocha-nine.vercel.app/" target="_blank" class="btn-link">Click link</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form id="contactForm">
+            <input type="hidden" name="access_key" value="83034c01-b028-4853-8513-1794faf217e0">
+            
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <div class="btn-box">
+                <button type="submit" id="submitBtn" class="btn">Send Message</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Hafiz M. Hussain | All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
